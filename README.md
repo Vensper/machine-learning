@@ -1,1 +1,4 @@
-# machine-learning
+# Machine Learning
+
+这是我的个人机器学习知识库。  
+我会在这里整理和记录机器学习相关的笔记、代码和资源。
